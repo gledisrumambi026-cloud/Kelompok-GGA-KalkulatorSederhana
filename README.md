@@ -52,4 +52,4 @@ Untuk menjalankan program kalkulator sederhana ini, pengguna perlu mempersiapkan
 
 | Gledis Yunisty Gloria Rumambi | 260211060011 | [gledisrumambi026-cloud](https://github.com/gledisrumambi026-cloud) |
 | Glenn Miracle Yeremia Montolalu | 260211060073 | [glennmdev-cloud](https://github.com/glennmdev-cloud ) |
-| Avril Michiko Wua | 260211060019 | [amchkow-cloud]([LINK_PROFIL_AVRIL](https://github.com/amchkow-cloud) |
+| Avril Michiko Wua | 260211060019 | [amchkow-cloud](https://github.com/amchkow-cloud) |
