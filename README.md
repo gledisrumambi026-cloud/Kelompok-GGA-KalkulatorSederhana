@@ -64,6 +64,10 @@ Untuk menjalankan program kalkulator sederhana ini, pengguna perlu mempersiapkan
 7. Masukkan angka pertama dan angka kedua.
 8. Program akan menampilkan hasil perhitungan pada layar.
 
+## Dokumentasi Teknis
+
+![image alt](https://github.com/gledisrumambi026-cloud/Kelompok-GGAKalkulatorSederhana/blob/3e64983b074153ba360f756df7dd6081543672b7/Flowchart.jpg)
+
 ## Daftar Kontributor
 
 | Gledis Yunisty Gloria Rumambi | 260211060011 | [gledisrumambi026-cloud](https://github.com/gledisrumambi026-cloud) |
