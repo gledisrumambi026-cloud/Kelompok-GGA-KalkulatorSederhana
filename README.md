@@ -17,9 +17,34 @@ operasi matematika dasar.
 ## Bahasa Pemrograman
 Python
 
+## Panduan Instalasi
+
+Untuk menjalankan program kalkulator sederhana ini, pengguna perlu mempersiapkan Python dan mengunduh file proyek dari repository GitHub.
+
+### Persyaratan
+- Python 3 telah terinstal pada komputer.
+- Git telah terinstal untuk menggunakan metode clone repository.
+
+### Langkah Instalasi
+
+1. Buka Command Prompt atau terminal.
+2. Clone repository menggunakan perintah berikut:
+
+   ```bash
+   git clone https://github.com/gledisrumambi026-cloud/Kelompok-GGA-KalkulatorSederhana.git
+   ```
+
+3. Masuk ke folder proyek:
+
+   ```bash
+   cd Kelompok-GGA-KalkulatorSederhana
+   ```
+
+4. Pastikan file `Kalkulator.py` tersedia di dalam folder proyek.
+
 ## Cara Menjalankan Program
 1. Pastikan Python sudah terinstal.
-2. Buka file Kalkulator.py.
+2. Buka terminal pada folder proyek.
 3. Jalankan program menggunakan Python.
 4. Pilih operasi matematika yang diinginkan.
 
