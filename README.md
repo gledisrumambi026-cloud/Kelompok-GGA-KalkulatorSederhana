@@ -49,10 +49,20 @@ Untuk menjalankan program kalkulator sederhana ini, pengguna perlu mempersiapkan
 4. Pastikan file `Kalkulator.py` tersedia di dalam folder proyek.
 
 ## Cara Menjalankan Program
-1. Pastikan Python sudah terinstal.
-2. Buka terminal pada folder proyek.
-3. Jalankan program menggunakan Python.
-4. Pilih operasi matematika yang diinginkan.
+
+1. Pastikan Python 3 sudah terinstal pada komputer.
+2. Buka terminal atau Command Prompt.
+3. Masuk ke folder proyek kalkulator.
+4. Jalankan program menggunakan perintah berikut:
+
+   ```bash
+   python Kalkulator.py
+   ```
+
+5. Setelah program berjalan, menu kalkulator akan ditampilkan.
+6. Pilih operasi matematika yang tersedia dengan memasukkan angka pilihan.
+7. Masukkan angka pertama dan angka kedua.
+8. Program akan menampilkan hasil perhitungan pada layar.
 
 ## Daftar Kontributor
 
