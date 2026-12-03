@@ -67,7 +67,7 @@ Untuk menjalankan program kalkulator sederhana ini, pengguna perlu mempersiapkan
 ## Dokumentasi Teknis
 
 1. Flowchart
-![image alt](https://github.com/gledisrumambi026-cloud/Kelompok-GGA-KalkulatorSederhana/blob/main/FLOWCHART.jpg?raw=true)
+![image alt](https://github.com/gledisrumambi026-cloud/Kelompok-GGA-KalkulatorSederhana/blob/main/Flowchart%20kalkulator%20sederhana.jpg?raw=true)
 
 2. Penjelasan flowchart
 ![image alt](https://github.com/gledisrumambi026-cloud/Kelompok-GGA-KalkulatorSederhana/blob/main/Penjelasan%20Flowchart.jpg?raw=true)
