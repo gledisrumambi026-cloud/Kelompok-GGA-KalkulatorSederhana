@@ -1,4 +1,10 @@
-# Kelompok-GGA---Kalkulator-
+# **KALKULATOR SEDERHANA KELOMPOK GGA**
+
+## Pendahuluan
+
+Kalkulator Sederhana merupakan sebuah program berbasis Python yang dikembangkan untuk melakukan perhitungan matematika dasar. Program ini dibuat sebagai bagian dari proyek kolaborasi kelompok dalam menerapkan konsep dasar pemrograman Python, seperti penggunaan fungsi, input, output, dan percabangan kondisi.
+
+Melalui program ini, pengguna dapat melakukan operasi matematika dengan memasukkan angka dan memilih jenis perhitungan yang tersedia. Pengembangan proyek ini juga bertujuan untuk meningkatkan pemahaman anggota kelompok mengenai proses pembuatan program serta kerja sama dalam pengembangan proyek menggunakan GitHub.
 
 ## Deskripsi Proyek
 Proyek ini merupakan tugas kolaborasi Python
